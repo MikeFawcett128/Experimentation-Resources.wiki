@@ -27,7 +27,7 @@
 * [Omnicalculator](https://www.omnicalculator.com/statistics#s-180) - A set of descriptive statistics calculators
 
 ## Plugins & Stats Tools
-* [Real Statistics Excel Plugin] (https://www.real-statistics.com/free-download/)
+* [Real Statistics Excel Plugin](https://www.real-statistics.com/free-download/)
 
 ## A/B Testing & Experimentation Tools
 ### Basic Tools
