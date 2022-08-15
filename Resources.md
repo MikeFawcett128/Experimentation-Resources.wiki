@@ -15,7 +15,7 @@
 * Maturity Audit - [Downloadable maturity audit from Fresh Egg](https://www.freshegg.co.uk/cro/cro-maturity-audit-template)
 * Webinar - [Experimentation maturity webinar](https://www.freshegg.co.uk/cro/maturity-audit)
 
-# Tools
+# Online Tools
 ## Calculators
 * [AB Test Guide's Power & Significance calculator](https://abtestguide.com/calc/)
 * [AB Test Guide's Bayesian Calculator](https://abtestguide.com/bayesian/)
@@ -23,3 +23,12 @@
 * [Confidence Intervals - Single or Multiple Samples - Proportions & Means - Absolute & Relative - Gigacalculator](https://www.gigacalculator.com/calculators/confidence-interval-calculator.php)
 * [Average Order Value Z-Test by Convert](https://www.convert.com/calculator/average-order-value/?confidence=0.95&power=0.8&tails=2&correction=none)
 * [Standard Deviation Calculator - Gigacalculator](https://www.gigacalculator.com/calculators/standard-deviation-calculator.php)
+
+## A/B Testing & Experimentation Tools
+### Basic Tools
+* [GTM Testing from ABTestGuide](https://abtestguide.com/gtmtesting/)
+* [Google Optimize - Resource Hub](https://support.google.com/optimize/answer/6197440?hl=en#zippy=%2Cin-this-article)
+### My Favourites
+* [Webtrends Optimize - For smart architecture, great features, ease of use and frequency of product development](https://www.webtrends-optimize.com/)
+* [Optimizely - For great UI and innovative 'Bayesian + Sequential' stats engine](https://www.optimizely.com/)
+* [SiteSpect - For faster tests and less flicker](https://www.sitespect.com/)
