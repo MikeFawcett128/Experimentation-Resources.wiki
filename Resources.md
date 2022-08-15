@@ -37,7 +37,8 @@ Web Site Experimenters](https://pdfs.semanticscholar.org/7950/675a13e2c57d79629c
 * Webinar - [Experimentation maturity webinar](https://www.freshegg.co.uk/cro/maturity-audit)
 
 ## Other Repositories
-* [Microsoft EXP](https://www.microsoft.com/en-us/research/group/experimentation-platform-exp/)
+* Collection of articles, papers & videos - [Microsoft EXP](https://www.microsoft.com/en-us/research/group/experimentation-platform-exp/)
+* Github Repository - [Davis Treybig's Experimentation Resources](https://github.com/DavisTrey/ExperimentationResources) 
 
 # Tools
 ## Online Calculators
