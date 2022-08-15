@@ -33,6 +33,7 @@ Web Site Experimenters](https://pdfs.semanticscholar.org/7950/675a13e2c57d79629c
 
 # Tools
 ## Online Calculators
+* [Analytics Toolkit](https://www.analytics-toolkit.com/) - A range of calculators from the man who wrote the book on experimentation statistics
 * [AB Test Guide's Power & Significance calculator](https://abtestguide.com/calc/)
 * [AB Test Guide's Bayesian Calculator](https://abtestguide.com/bayesian/)
 * [CXL's significance and power calculator - Z-Test or Bayesian](https://cxl.com/ab-test-calculator/)
