@@ -15,14 +15,19 @@
 * Maturity Audit - [Downloadable maturity audit from Fresh Egg](https://www.freshegg.co.uk/cro/cro-maturity-audit-template)
 * Webinar - [Experimentation maturity webinar](https://www.freshegg.co.uk/cro/maturity-audit)
 
-# Online Tools
-## Calculators
+# Tools
+## Online Calculators
 * [AB Test Guide's Power & Significance calculator](https://abtestguide.com/calc/)
 * [AB Test Guide's Bayesian Calculator](https://abtestguide.com/bayesian/)
 * [P-value Calculator - Z & T-Tests - Proportions & Means - Absolute & Relative - Gigacalculator](https://www.gigacalculator.com/calculators/p-value-significance-calculator.php)
 * [Confidence Intervals - Single or Multiple Samples - Proportions & Means - Absolute & Relative - Gigacalculator](https://www.gigacalculator.com/calculators/confidence-interval-calculator.php)
 * [Average Order Value Z-Test by Convert](https://www.convert.com/calculator/average-order-value/?confidence=0.95&power=0.8&tails=2&correction=none)
 * [Standard Deviation Calculator - Gigacalculator](https://www.gigacalculator.com/calculators/standard-deviation-calculator.php)
+* [Omnicalculator](https://www.omnicalculator.com/statistics#s-181) - A set of inferential statistics calculators
+* [Omnicalculator](https://www.omnicalculator.com/statistics#s-180) - A set of descriptive statistics calculators
+
+## Plugins & Stats Tools
+* [Real Statistics Excel Plugin] (https://www.real-statistics.com/free-download/)
 
 ## A/B Testing & Experimentation Tools
 ### Basic Tools
