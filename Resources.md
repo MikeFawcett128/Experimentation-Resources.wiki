@@ -11,6 +11,7 @@ Web Site Experimenters](https://pdfs.semanticscholar.org/7950/675a13e2c57d79629c
 * Podcast - [1,000 Experiments Club](https://www.abtasty.com/1000-experiments-club/) - by AB Tasty
 
 ## Statistics
+* Glossary - [Glossary of A/B Testing Terms](https://www.analytics-toolkit.com/glossary/)
 * Article - [P-values and Confidence Intervals Explained](https://blog.analytics-toolkit.com/2022/p-values-and-confidence-intervals-explained/)
 * Article - [Statistical Significance for Non-Binomial Metrics](https://blog.analytics-toolkit.com/2017/statistical-significance-non-binomial-metrics-revenue-time-site-pages-session-aov-rpu/)
 ### Meta Analyses
@@ -34,6 +35,9 @@ Web Site Experimenters](https://pdfs.semanticscholar.org/7950/675a13e2c57d79629c
 * Article - [5 ways to supercharge your insurance A/B testing program](https://www.freshegg.co.uk/blog/five-ways-to-supercharge-your-insurance-a-b-testing-program)
 * Maturity Audit - [Downloadable maturity audit from Fresh Egg](https://www.freshegg.co.uk/cro/cro-maturity-audit-template)
 * Webinar - [Experimentation maturity webinar](https://www.freshegg.co.uk/cro/maturity-audit)
+
+## Other Repositories
+* [Microsoft EXP](https://www.microsoft.com/en-us/research/group/experimentation-platform-exp/)
 
 # Tools
 ## Online Calculators
