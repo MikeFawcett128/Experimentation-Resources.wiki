@@ -1,9 +1,11 @@
-### Articles 
+# Written Resources - Articles, papers etc.
 
-## Articles - Variance reduction
-# CUPED
-* https://towardsdatascience.com/how-to-double-a-b-testing-speed-with-cuped-f80460825a90
-* https://booking.ai/how-booking-com-increases-the-power-of-online-experiments-with-cuped-995d186fff1d
-* https://medium.com/bbc-data-science/increasing-experiment-sensitivity-through-pre-experiment-variance-reduction-166d7d00d8fd
-
+## Variance reduction
+### CUPED
+* Article - [General CUPED explainer](https://towardsdatascience.com/how-to-double-a-b-testing-speed-with-cuped-f80460825a90)
+* Article - [Increasing power with CUPED at booking.com](https://booking.ai/how-booking-com-increases-the-power-of-online-experiments-with-cuped-995d186fff1d)
+* Article - [Variance reduction at the BBC](https://medium.com/bbc-data-science/increasing-experiment-sensitivity-through-pre-experiment-variance-reduction-166d7d00d8fd)
+* Article - [CUPED available from StatSig](https://blog.statsig.com/cuped-on-statsig-d57f23122d0e)
+* Paper - [CUPED at Microsoft](https://exp-platform.com/Documents/2013-02-CUPED-ImprovingSensitivityOfControlledExperiments.pdf)
+* Paper - [Increasing test sensitivity at Netflix](https://www.kdd.org/kdd2016/papers/files/adp0945-xieA.pdf)
 ***
