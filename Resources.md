@@ -8,6 +8,7 @@ Introduction, Pitfalls, and Scaling](https://www.exp-platform.com/Documents/2016
 * Slides - [Seven Rules of Thumb for
 Web Site Experimenters](https://pdfs.semanticscholar.org/7950/675a13e2c57d79629ce5f0ddf81e3bca3502.pdf)
 * Video Presentation - [A/B Testing Pitfalls](https://www.youtube.com/watch?v=HEGI5QN3fXE) - Ronny Kohavi's talk at CXL Live 2016
+* Podcast - [1,000 Experiments Club](https://www.abtasty.com/1000-experiments-club/) - by AB Tasty
 
 ## In-house experimentation platforms
 * Article - [Under the hood of Uber's Experimentation Platform](https://eng.uber.com/xp/)
