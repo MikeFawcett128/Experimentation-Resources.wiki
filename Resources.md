@@ -37,3 +37,7 @@
 * [Webtrends Optimize](https://www.webtrends-optimize.com/) - For smart architecture, great features, ease of use and frequency of product development
 * [Optimizely](https://www.optimizely.com/) - For great UI and innovative 'Bayesian + Sequential' stats engine
 * [SiteSpect](https://www.sitespect.com/) - For faster tests and less flicker
+
+# Learning
+* [StatQuest by Josh Starmer](https://www.youtube.com/c/joshstarmer) - YouTube channel featuring short explainer videos about statistics using jargon-free, brain-friendly language and diagrams - very little maths, yay!
+
