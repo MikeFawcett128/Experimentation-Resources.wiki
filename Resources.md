@@ -29,6 +29,6 @@
 * [GTM Testing from ABTestGuide](https://abtestguide.com/gtmtesting/)
 * [Google Optimize - Resource Hub](https://support.google.com/optimize/answer/6197440?hl=en#zippy=%2Cin-this-article)
 ### My Favourites
-* [Webtrends Optimize - For smart architecture, great features, ease of use and frequency of product development](https://www.webtrends-optimize.com/)
-* [Optimizely - For great UI and innovative 'Bayesian + Sequential' stats engine](https://www.optimizely.com/)
-* [SiteSpect - For faster tests and less flicker](https://www.sitespect.com/)
+* [Webtrends Optimize](https://www.webtrends-optimize.com/) - For smart architecture, great features, ease of use and frequency of product development
+* [Optimizely](https://www.optimizely.com/) - For great UI and innovative 'Bayesian + Sequential' stats engine
+* [SiteSpect](https://www.sitespect.com/) - For faster tests and less flicker
