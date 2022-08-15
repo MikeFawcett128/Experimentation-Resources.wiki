@@ -11,6 +11,7 @@ Web Site Experimenters](https://pdfs.semanticscholar.org/7950/675a13e2c57d79629c
 * Podcast - [1,000 Experiments Club](https://www.abtasty.com/1000-experiments-club/) - by AB Tasty
 
 ## Statistics
+* Article - [P-values and Confidence Intervals Explained](https://blog.analytics-toolkit.com/2022/p-values-and-confidence-intervals-explained/)
 * Article - [Statistical Significance for Non-Binomial Metrics](https://blog.analytics-toolkit.com/2017/statistical-significance-non-binomial-metrics-revenue-time-site-pages-session-aov-rpu/)
 ### Meta Analyses
 * [Meta Analysis paper](https://academic.oup.com/humrep/article/29/8/1622/2914052?login=false)
