@@ -8,4 +8,11 @@
 * Article - [CUPED available from StatSig](https://blog.statsig.com/cuped-on-statsig-d57f23122d0e)
 * Paper - [CUPED at Microsoft](https://exp-platform.com/Documents/2013-02-CUPED-ImprovingSensitivityOfControlledExperiments.pdf)
 * Paper - [Increasing test sensitivity at Netflix](https://www.kdd.org/kdd2016/papers/files/adp0945-xieA.pdf)
+
+## My articles and content
+* Article - [Experimentation maturity long-read](https://www.freshegg.co.uk/blog/power-up-your-experimentation-programme-with-the-fresh-egg-cro-maturity-model)
+* Article - [5 ways to supercharge your insurance A/B testing program](https://www.freshegg.co.uk/blog/five-ways-to-supercharge-your-insurance-a-b-testing-program)
+* Maturity Audit - [Downloadable maturity audit from Fresh Egg](https://www.freshegg.co.uk/cro/cro-maturity-audit-template)
+* Webinar - [Experimentation maturity webinar](https://www.freshegg.co.uk/cro/maturity-audit)
+
 ***
