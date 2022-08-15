@@ -1,7 +1,10 @@
 # Written Resources - Articles, papers etc.
 
-## The in-house experimentation platforms of leading companies
-* [Under the hood of Uber's Experimentation Platform](https://eng.uber.com/xp/)
+## General
+* Article - [The surprising power of online experiments](https://hbr.org/2017/09/the-surprising-power-of-online-experiments) - Harvard Business Review
+
+## In-house experimentation platforms
+* Article - [Under the hood of Uber's Experimentation Platform](https://eng.uber.com/xp/)
 
 ## Variance reduction
 ### CUPED
