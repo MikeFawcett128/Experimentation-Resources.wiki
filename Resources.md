@@ -47,6 +47,7 @@ Web Site Experimenters](https://pdfs.semanticscholar.org/7950/675a13e2c57d79629c
 * [Standard Deviation Calculator - Gigacalculator](https://www.gigacalculator.com/calculators/standard-deviation-calculator.php)
 * [Omnicalculator](https://www.omnicalculator.com/statistics#s-181) - A set of inferential statistics calculators
 * [Omnicalculator](https://www.omnicalculator.com/statistics#s-180) - A set of descriptive statistics calculators
+* [Gigacalculator](https://www.gigacalculator.com/calculators/statistics/) - All statistics calculators
 
 ## Plugins & Stats Tools
 * [Real Statistics Excel Plugin](https://www.real-statistics.com/free-download/)
