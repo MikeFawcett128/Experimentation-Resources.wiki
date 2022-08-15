@@ -1,5 +1,8 @@
 # Written Resources - Articles, papers etc.
 
+## The in-house experimentation platforms of leading companies
+* [Under the hood of Uber's Experimentation Platform](https://eng.uber.com/xp/)
+
 ## Variance reduction
 ### CUPED
 * Article - [General CUPED explainer](https://towardsdatascience.com/how-to-double-a-b-testing-speed-with-cuped-f80460825a90)
