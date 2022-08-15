@@ -17,6 +17,7 @@
 
 # Tools
 ## Calculators
+* [P-value Calculator - Z & T-Tests - Proportions & Means - Absolute & Relative](https://www.gigacalculator.com/calculators/p-value-significance-calculator.php)
+* [Confidence Intervals - Single or Multiple Samples - Proportions & Means - Absolute & Relative](https://www.gigacalculator.com/calculators/confidence-interval-calculator.php)
 * [Average Order Value Z-Test by Convert](https://www.convert.com/calculator/average-order-value/?confidence=0.95&power=0.8&tails=2&correction=none)
-# Significance, P-Values, Experimentation Stats etc.
 * [Standard Deviation Calculator](https://www.gigacalculator.com/calculators/standard-deviation-calculator.php)
