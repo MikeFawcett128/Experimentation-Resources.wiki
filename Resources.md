@@ -15,4 +15,8 @@
 * Maturity Audit - [Downloadable maturity audit from Fresh Egg](https://www.freshegg.co.uk/cro/cro-maturity-audit-template)
 * Webinar - [Experimentation maturity webinar](https://www.freshegg.co.uk/cro/maturity-audit)
 
-***
+# Tools
+## Calculators
+* [Average Order Value Z-Test by Convert](https://www.convert.com/calculator/average-order-value/?confidence=0.95&power=0.8&tails=2&correction=none)
+# Significance, P-Values, Experimentation Stats etc.
+* [Standard Deviation Calculator](https://www.gigacalculator.com/calculators/standard-deviation-calculator.php)
