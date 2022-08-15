@@ -10,6 +10,9 @@ Web Site Experimenters](https://pdfs.semanticscholar.org/7950/675a13e2c57d79629c
 * Video Presentation - [A/B Testing Pitfalls](https://www.youtube.com/watch?v=HEGI5QN3fXE) - Ronny Kohavi's talk at CXL Live 2016
 * Podcast - [1,000 Experiments Club](https://www.abtasty.com/1000-experiments-club/) - by AB Tasty
 
+## Statistics
+* Article - [Statistical Significance for Non-Binomial Metrics](https://blog.analytics-toolkit.com/2017/statistical-significance-non-binomial-metrics-revenue-time-site-pages-session-aov-rpu/)
+
 ## In-house experimentation platforms
 * Article - [Under the hood of Uber's Experimentation Platform](https://eng.uber.com/xp/)
 
