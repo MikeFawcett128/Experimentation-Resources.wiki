@@ -68,4 +68,5 @@ Web Site Experimenters](https://pdfs.semanticscholar.org/7950/675a13e2c57d79629c
 
 # Learning
 * [StatQuest by Josh Starmer](https://www.youtube.com/c/joshstarmer) - YouTube channel featuring short explainer videos about statistics using jargon-free, brain-friendly language and diagrams - very little maths, yay!
+* [Behavioural Economics Bootcamp - by Irrational Labs](https://behavioraleconomicsbootcamp.com/) - A wonderful course about how to apply behavioural economics to product development and growth - self-paced and online. Finance and Health-specific courses available too, bonus!    
 
