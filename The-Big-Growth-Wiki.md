@@ -1,6 +1,8 @@
 ## A (work in progress) resource repository 
-![](https://lh3.googleusercontent.com/ogw/AOLn63FTXido8EhQi_bTDfbEApKghKk77-aOfN8m2mlR=s64-c-mo)
 Hi, I'm Mike.
+
+![](https://lh3.googleusercontent.com/ogw/AOLn63FTXido8EhQi_bTDfbEApKghKk77-aOfN8m2mlR=s64-c-mo)
+
 I've spent the last 15'ish years helping businesses grow through website optimisation  
 ... this is where I story all my favourite links and resources 
 
