@@ -4,6 +4,7 @@ Hi, I'm Mike.
 ![](https://lh3.googleusercontent.com/ogw/AOLn63FTXido8EhQi_bTDfbEApKghKk77-aOfN8m2mlR=s64-c-mo)
 
 I've spent the last 15'ish years growing businesses through website optimisation. 
+
 I'm into Experimentation, Conversion Rate Optimisation, Decision-Science and Behavioural Psychology.   
 ... this is where I store all my favourite links and resources.  
 
