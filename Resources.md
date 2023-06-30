@@ -13,8 +13,10 @@ Web Site Experimenters](https://pdfs.semanticscholar.org/7950/675a13e2c57d79629c
 * Paper - [What Should the Primary Metric be for Experimentation Platforms?](https://drive.google.com/file/d/1SBrtG0KIVUWvgBysCUEk-JAm7m3m5LRZ/view)
 
 ## Behavioural Psychology
-* [Growth Design's list of Cognitive Bias Cheat Sheet](https://growth.design/psychology) - A list of common biases with brief explanations and a cheat sheet (see bottom of page) 
+* [Growth Design's list of Cognitive Bias Cheat Sheet](https://growth.design/psychology) - A list of common biases with brief explanations
 * [Goglode's Cookook](https://www.coglode.com/cookbook) - An Encyclopedia of cognitive biases and how to use them in product design 
+* [The Decision Lab's Cognitive Bias Index](https://thedecisionlab.com/biases-index) - Another great repository of biases, each with their own page
+* [insideBE's repository of case studies] - Access is paid-for but it's a great source of examples
 
 ## Statistics
 * Glossary - [Glossary of A/B Testing Terms](https://www.analytics-toolkit.com/glossary/)
