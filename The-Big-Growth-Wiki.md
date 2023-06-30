@@ -5,7 +5,7 @@ Hi, I'm Mike.
 
 I've spent the last 15'ish years growing businesses through website optimisation. 
 
-I'm into Experimentation, Conversion Rate Optimisation, Decision-Science and Behavioural Psychology.   
+I'm into Experimentation / CRO (whatever you want to call it), Decision Science and Behavioural Psychology.   
 ... this is where I store all my favourite links and resources.  
 
 * [Here's my linkedin](https://www.linkedin.com/in/mike-fawcett-cro-ux-analytics/)
