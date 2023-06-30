@@ -17,6 +17,7 @@ Web Site Experimenters](https://pdfs.semanticscholar.org/7950/675a13e2c57d79629c
 * [Goglode's Cookook](https://www.coglode.com/cookbook) - An Encyclopedia of cognitive biases and how to use them in product design 
 * [The Decision Lab's Cognitive Bias Index](https://thedecisionlab.com/biases-index) - Another great repository of biases, each with their own page
 * [insideBE's repository of case studies](https://insidebe.com/topics/case-studies/) - Access is paid-for but it's a great source of examples
+* [Nudge Podcast](https://www.nudgepodcast.com/) - the best short-form podcast on behavioural psychology (imho)
 
 ## Statistics
 * Glossary - [Glossary of A/B Testing Terms](https://www.analytics-toolkit.com/glossary/)
