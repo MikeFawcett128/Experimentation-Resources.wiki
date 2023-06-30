@@ -12,6 +12,10 @@ Web Site Experimenters](https://pdfs.semanticscholar.org/7950/675a13e2c57d79629c
 * Podcast - [1,000 Experiments Club](https://www.abtasty.com/1000-experiments-club/) - by AB Tasty
 * Paper - [What Should the Primary Metric be for Experimentation Platforms?](https://drive.google.com/file/d/1SBrtG0KIVUWvgBysCUEk-JAm7m3m5LRZ/view)
 
+## Behavioural Psychology
+* [Growth Design's list of Cognitive Bias Cheat Sheet](https://growth.design/psychology) - A list of common biases with brief explanations and a cheat sheet (see bottom of page) 
+* [Goglode's Cookook](https://www.coglode.com/cookbook) - An Encyclopedia of cognitive biases and how to use them in product design 
+
 ## Statistics
 * Glossary - [Glossary of A/B Testing Terms](https://www.analytics-toolkit.com/glossary/)
 * Article - [P-values and Confidence Intervals Explained](https://blog.analytics-toolkit.com/2022/p-values-and-confidence-intervals-explained/)
