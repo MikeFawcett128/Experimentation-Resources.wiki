@@ -1,6 +1,6 @@
 ## A (work in progress) resource repository 
 Hi, I'm Mike.
-I've spent the last 15'ish years helping businesses grow via website optimisation  
+I've spent the last 15'ish years helping businesses grow through website & marketing optimisation  
 ... this is where I story all my favourite links and resources 
 
 * [Here's my linkedin](https://www.linkedin.com/in/mike-fawcett-cro-ux-analytics/)
