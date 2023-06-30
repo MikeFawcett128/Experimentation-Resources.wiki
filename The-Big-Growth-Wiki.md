@@ -1,6 +1,7 @@
 ## A (work in progress) resource repository 
 Hi, I'm Mike.
-![](https://media.licdn.com/dms/image/C4D03AQEmXo0Ylx3XcA/profile-displayphoto-shrink_400_400/0/1546115886694?e=1693440000&v=beta&t=mvYRC324sYEXvTglv1_hxlYz_eguXRb9S0P1wLyGlkI) 
+![](https://pbs.twimg.com/profile_images/559352460935172096/JtceS5y9_400x400.jpeg) 
+
 I've spent the last 15'ish years helping businesses grow via website optimisation  
 ... this is where I story all my favourite links and resources 
 
