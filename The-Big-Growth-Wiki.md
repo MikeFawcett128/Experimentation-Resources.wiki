@@ -1,5 +1,6 @@
 ## A (work in progress) resource repository 
 Hi, I'm Mike.
+
 ![](https://pbs.twimg.com/profile_images/559352460935172096/JtceS5y9_400x400.jpeg) 
 
 I've spent the last 15'ish years helping businesses grow via website optimisation  
