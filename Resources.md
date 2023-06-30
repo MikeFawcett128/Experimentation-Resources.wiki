@@ -1,6 +1,7 @@
 # Resources - Articles, papers, videos etc.
 
 ## General
+* Link list - [Most cited sources/papers in A/B Testing](https://docs.google.com/spreadsheets/d/1PAWG7NWVEwAwwfrd9b-V5o5q4nB6i67N2ITrzyrIdP0/htmlview)
 * Article - [The surprising power of online experiments](https://hbr.org/2017/09/the-surprising-power-of-online-experiments) - Harvard Business Review
 * Paper - [Unexpected results in online controlled experiments](https://www.researchgate.net/publication/220520287_Unexpected_Results_in_Online_Controlled_Experiments)
 * Slides - [Online Controlled Experiments:
