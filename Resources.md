@@ -49,6 +49,7 @@ Web Site Experimenters](https://pdfs.semanticscholar.org/7950/675a13e2c57d79629c
 * [AB Test Guide's Bayesian Calculator](https://abtestguide.com/bayesian/)
 * [CXL's significance and power calculator - Z-Test or Bayesian](https://cxl.com/ab-test-calculator/)
 * [P-value Calculator - Z & T-Tests - Proportions & Means - Absolute & Relative - Gigacalculator](https://www.gigacalculator.com/calculators/p-value-significance-calculator.php)
+* [Convert.com's AOV and RPV test calculators (for non-binomial metrics)](https://www.convert.com/calculator/revenue-per-visitor/?confidence=0.95&power=0.8&tails=2&correction=none)
 * [Confidence Intervals - Single or Multiple Samples - Proportions & Means - Absolute & Relative - Gigacalculator](https://www.gigacalculator.com/calculators/confidence-interval-calculator.php)
 * [Average Order Value Z-Test by Convert](https://www.convert.com/calculator/average-order-value/?confidence=0.95&power=0.8&tails=2&correction=none)
 * [Standard Deviation Calculator - Gigacalculator](https://www.gigacalculator.com/calculators/standard-deviation-calculator.php)
