@@ -9,6 +9,5 @@ I've spent the last 15'ish years growing businesses through website optimisation
 * [Here's my linkedin](https://www.linkedin.com/in/mike-fawcett-cro-ux-analytics/)
 * [Here's the big list of resources]() - (I promise to tidy this up someday)
 
-![](https://pbs.twimg.com/profile_images/559352460935172096/JtceS5y9_400x400.jpeg) 
 
 ![](https://innovationcloud.com/pub/blog/15982559681755_innovation_cloud_-_experimentation.png)
