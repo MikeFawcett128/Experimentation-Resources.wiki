@@ -81,3 +81,5 @@ Web Site Experimenters](https://pdfs.semanticscholar.org/7950/675a13e2c57d79629c
 * [Behavioural Economics Bootcamp - by Irrational Labs](https://behavioraleconomicsbootcamp.com/) - A wonderful course about how to apply behavioural economics to product development and growth - self-paced and online. Finance and Health-specific courses available too, bonus!    
 * [Very Good Copy - Transformational Landing Pages course](https://www.verygoodcopy.com/vgc-masterclass) - An in-depth  landing page optimisation course with a lazer-focus on writing compelling, persuasive copy - invaluable! 
 * [Growth Design - Interface design and product psychology case studies and courses](https://growth.design/case-studies) - Engaging and addictive case-studies presented in a novel, brain-friendly format. Product psychology masterclass available too, take my money! 
+
+[GA4 - estimated user count, what to do, why is it a problem?](https://youtu.be/yDdubUcDq8M?si=0v0KJ8yOZuMdyWri) - a TLC webinar session discussing one of the biggest technical obstacles for analysing A/B test results using GA4 data 
